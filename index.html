@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>元旦快乐！</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- 背景烟花画布 -->
+    <canvas id="fireworksCanvas"></canvas>
+
+    <!-- 主容器 -->
+    <div id="mainContainer">
+        <!-- 导航栏 -->
+        <nav id="navbar">
+            <div class="nav-brand">🎊 元旦游戏厅</div>
+            <div class="nav-tabs">
+                <button class="tab-btn active" data-tab="countdown">烟花倒计时</button>
+                <button class="tab-btn" data-tab="zodiac">生肖消消乐</button>
+                <button class="tab-btn" data-tab="gobang">五子棋</button>
+                <button class="tab-btn" data-tab="chess">中国象棋</button>
+                <a class="tab-btn" href="https://with-the-flow.github.io/DrawingStudentsID/" target="_blank" rel="noopener">抽学号</a>
+            </div>
+        </nav>
+        <!-- 烟花倒计时 -->
+        <div id="countdown" class="tab-content active">
+            <div id="countdownDisplay" class="countdown-display">
+                <h2>距离元旦还有</h2>
+                <div id="timeLeft" class="time-left">计算中...</div>
+            </div>
+            <div id="newYearGreeting" class="greeting-card" style="display: none;">
+                <h1>🎉 元旦快乐！🐎 马年吉祥！</h1>
+                <p>愿您马到成功，万事如意！</p>
+            </div>
+        </div>
+    </div>
+    <!-- 加载所有JS模块 -->
+    <script src="js/fireworks.js"></script>
+    <script src="js/countdown.js"></script>
+    <script src="js/zodiac.js"></script>
+    <script src="js/gobang.js"></script>
+    <script src="js/chess/engine.js"></script>
+    <script src="js/chess/ai.js"></script>
+    <script src="js/chess/ui.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
